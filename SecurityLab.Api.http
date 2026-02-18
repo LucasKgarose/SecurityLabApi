@@ -1,0 +1,6 @@
+@SecurityLab.Api_HostAddress = http://localhost:5291
+
+GET {{SecurityLab.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
